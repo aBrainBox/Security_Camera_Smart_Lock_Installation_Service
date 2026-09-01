@@ -13,7 +13,7 @@
   <style>
     .page-header {
       padding: calc(80px + var(--space-xl)) 0 var(--space-xl) 0;
-      background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.9)), url('https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg');
+      background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&q=80&w=1920');
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -66,6 +66,11 @@
       align-self: flex-start;
     }
 
+    [data-theme="dark"] .blog-tag {
+      background: rgba(96, 165, 250, 0.15);
+      color: #60A5FA; /* Lighter blue for better contrast */
+    }
+
     .blog-title {
       font-size: 1.2rem;
       margin-bottom: 10px;
@@ -88,7 +93,6 @@
     }
     
     .category-title {
-      border-bottom: 2px solid var(--color-primary);
       display: inline-block;
       padding-bottom: 10px;
       margin-bottom: var(--space-md);

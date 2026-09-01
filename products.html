@@ -44,15 +44,23 @@
       transform: scale(1.1);
     }
 
+    .glass-card h3 {
+      min-height: 4rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
     .features-list {
-      margin: var(--space-sm) auto;
+      margin: var(--space-sm) 0;
       padding: 0;
       font-size: 0.9rem;
       flex-grow: 1;
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      width: fit-content;
+      width: 100%;
     }
 
     .features-list li {
@@ -64,8 +72,8 @@
     }
 
     .category-title {
-      border-bottom: 2px solid var(--color-primary);
-      display: inline-block;
+      display: block;
+      text-align: center;
       padding-bottom: 10px;
       margin-bottom: var(--space-md);
     }

@@ -83,7 +83,7 @@ ul {
   font-family: var(--font-heading);
   font-weight: 600;
   border-radius: 50px;
-  border: none;
+  border: 2px solid transparent;
   cursor: pointer;
   transition: all var(--transition-fast);
   text-align: center;
